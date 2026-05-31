@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday! ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Musik Latar Website -->
+<audio id="backsound-web" src="image/backsound.mp3" loop></audio>
+
+<div id="main-wrapper">
+
+    <!-- SCREEN 1: TOMBOL KEJUTAN -->
+    <section id="card1" class="fullscreen-sec screen-center">
+        <div class="intro-box">
+            <h1>Hai Cantik... ✨</h1>
+            <p>Ada sesuatu yang mau aku sampein ke kamu hari ini. Coba klik tombol di bawah deh!</p>
+            <button class="btn-utama" onclick="bukaKado()">Klik di Sini ❤️</button>
+        </div>
+    </section>
+
+    <!-- SCREEN 2: PARALLAX BIG HERO (Gantiin Slider) -->
+    <section id="card2" class="fullscreen-sec screen-center hidden">
+        <div class="parallax-bg"></div>
+        <div class="hero-typography">
+            <span class="hero-tagline">Halo Sayang</span>
+            <h1 class="hero-title">Happy Birthday To You</h1>
+            <p class="hero-subtext">Scroll kebawah yaa.. 💕</p>
+        </div>
+    </section>
+
+    <!-- SCREEN 3: VIDEO DALAM BOX (ZIG-ZAG KIRI) -->
+    <section class="fullscreen-sec screen-center hidden">
+        <div class="romantic-box">
+            <div class="box-text">
+                <span class="badge">My Wish</span>
+                <h2>Semoga... 🕊️</h2>
+                <p>Semoga di umur yang baru ini kamu selalu diberikan kebahagiaan, kesehatan, dan semua impian yang kamu semogakan bisa tercapai satu per satu. Amin. ❤️</p>
+            </div>
+            <div class="box-media">
+                <video id="video-ultah" class="media-inside" loop controls>
+                    <source src="image/video-ulang-tahun.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCREEN 4: FOTO DALAM BOX (ZIG-ZAG KANAN) -->
+    <section class="fullscreen-sec screen-center hidden">
+        <div class="romantic-box">
+            <div class="box-media">
+                <img src="image/image-us.png" alt="Foto Kenangan 2" class="media-inside">
+            </div>
+            <div class="box-text">
+                <span class="badge">My Hope</span>
+                <h2>Liat deh..</h2>
+                <p>Lucu yaa foto nya, aku tuh selalu ngebayangin setiap hari buat ketemu sama kamu, dan jujur aku punya keinginan pengen foto kaya gitu sama kamu, kita wujudin pelan pelan ya sayang.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCREEN 5: PESAN TERAKHIR (PENUTUP) -->
+        <!-- SCREEN 5: PESAN TERAKHIR (PENUTUP) -->
+        <section class="fullscreen-sec screen-center hidden">
+            <div class="romantic-box final-message-box">
+                <div class="box-text final-text-center">
+                    <span class="badge">Last Note From Me</span>
+                    <h2>Pesan terakhir buat kamu.. </h2>
+                    <p>Makasih ya udah mau bertahan dan berjalan sejauh ini sama aku. Aku bersyukur banget bisa punya kamu di hidup aku. Selamat ulang tahun sekali lagi sayang. Semoga semua doa baik kita dikabulkan sama Allah SWT. <br><br>I wish I could turn back the time. I'd find you sooner and love you longer. ❤️</p>
+                    
+                    <!-- TOMBOL DIRECT KE WA OTOMATIS (NEW TAB) -->
+                    <a href="https://api.whatsapp.com/send?phone=62895322205136&text=Makasih%20banyak%20yaaa%20sayang%20buat%20ucapan%20ultahnya%2C%20aku%20suka%20banget%20beneran!%20%E2%9D%A4%EF%B8%8F✨" 
+                       target="_blank" 
+                       class="btn-back-to-top" 
+                       style="display: inline-block; text-decoration: none; margin-bottom: 15px; background-color: #ff4d6d; color: white; border: none;">
+                       Pencet ini ya sayang ❤️
+                    </a>
+                </div>
+            </div>
+        </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
